@@ -25,6 +25,9 @@ The current available options are `CastShadow`, `Lighting`, and `RenderDistance`
 # Functions
 
 ## CastShadow
+Supports:
+* Blacklists
+
 If disabled, all the BaseParts of workspace will have their CastShadow disabled.
 
 You can blacklist specific parts that you don't want the module to touch *(their CastShadow will not be changed).*
