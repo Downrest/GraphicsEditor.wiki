@@ -51,3 +51,18 @@ ge.CastShadow.Blacklist = {game:GetService("Lighting").GlobalShadows} -- BLACKLI
 
 ge:SetOption(ge.Lighting, false)
 ```
+
+# RenderDistance
+Supports:
+* Blacklists
+* Distance
+
+If enabled, RenderDistance limits the player's sight, saving up memory by making objects that are too far from the player's current Distance not render at all *(by making the transparency to 1)*. Do note that this option can only be used on the client.
+
+You can blacklist specific parts that you don't want the module to touch.
+```lua
+local ge = require(game:GetService("ReplicatedStorage").GraphicsEditor).new()
+ge.CastShadow.Blacklist = {game:GetService("Lighting").GlobalShadows} -- BLACKLISTING
+
+ge:SetOption(ge.Lighting, false)
+```
