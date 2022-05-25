@@ -30,10 +30,24 @@ Supports:
 
 If disabled, all the BaseParts of workspace will have their CastShadow disabled.
 
-You can blacklist specific parts that you don't want the module to touch *(their CastShadow will not be changed).*
+You can blacklist specific parts that you don't want the module to touch.
 ```lua
-local ge = require(game.ReplicatedStorage.GraphicsEditor).new()
+local ge = require(game:GetService("ReplicatedStorage").GraphicsEditor).new()
 ge.CastShadow.Blacklist = {workspace.Part1, workspace.Part2} -- BLACKLISTING
 
 ge:SetOption(ge.CastShadow, false)
+```
+
+## Lighting
+Supports:
+* Blacklists
+
+If disabled, major Lighting effects such as GlobalShadows, ShadowSoftness, ExposureCompensation are disabled or false.
+
+You can blacklist specific parts that you don't want the module to touch.
+```lua
+local ge = require(game:GetService("ReplicatedStorage").GraphicsEditor).new()
+ge.CastShadow.Blacklist = {game:GetService("Lighting").GlobalShadows} -- BLACKLISTING
+
+ge:SetOption(ge.Lighting, false)
 ```
