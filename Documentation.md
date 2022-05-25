@@ -19,3 +19,5 @@ ge:SetOptimization(ge.Lighting, true)
 ```
 -----
 There are two functions for the entire module, making it easier to use and navigate through. These are ```ge.new()``` and ```ge:SetOption(option: any, state: boolean)```
+
+The current available options are `CastShadow`, `Lighting`, and `RenderDistance`.
