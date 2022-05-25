@@ -15,7 +15,7 @@ Example usage:
 ```lua
 local ge = require(game:GetService("ReplicatedStorage").GraphicsEditor).new()
 
-ge:SetOptimization(ge.Lighting, true)
+ge:SetOption(ge.Lighting, false)
 ```
 
 There are two functions for the entire module, making it easier to use and navigate through. These are ```ge.new()``` and ```ge:SetOption(option: any, state: boolean)```
@@ -25,3 +25,12 @@ The current available options are `CastShadow`, `Lighting`, and `RenderDistance`
 # Functions
 
 ## CastShadow
+If disabled, all the BaseParts of workspace will have their CastShadow disabled.
+
+You can blacklist specific parts that you don't want the module to touch *(their CastShadow will not be changed).*
+```lua
+local ge = require(game.ReplicatedStorage.GraphicsEditor).new()
+ge.CastShadow.Blacklist = {workspace.Part1, workspace.Part2} -- BLACKLISTING
+
+ge:SetOption(ge.CastShadow, false)
+```
