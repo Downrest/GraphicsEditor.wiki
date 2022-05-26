@@ -20,7 +20,7 @@ ge:SetOption(ge.Lighting, false)
 
 There are two functions for the entire module, making it easier to use and navigate through. These are ```ge.new()``` and ```ge:SetOption(option: any, state: boolean)```
 
-The current available options are `CastShadow`, `Lighting`, and `RenderDistance`.
+The current available options are `CastShadow`, `Lighting`, `RenderDistance`, `PostProcessing`, and `TextureAppearance`.
 
 # Functions
 
@@ -30,7 +30,7 @@ Supports:
 
 If disabled, all the BaseParts of workspace will have their CastShadow disabled.
 
-You can blacklist specific parts that you don't want the module to touch.
+You can blacklist specific objects that you don't want the module to touch.
 ```lua
 local ge = require(game:GetService("ReplicatedStorage").GraphicsEditor).new()
 ge.CastShadow.Blacklist = {workspace.Part1, workspace.Part2} -- BLACKLISTING
@@ -44,7 +44,7 @@ Supports:
 
 If disabled, major Lighting effects such as GlobalShadows, ShadowSoftness, ExposureCompensation are disabled or false.
 
-You can blacklist specific parts that you don't want the module to touch.
+You can blacklist specific objects that you don't want the module to touch.
 ```lua
 local ge = require(game:GetService("ReplicatedStorage").GraphicsEditor).new()
 ge.CastShadow.Blacklist = {game:GetService("Lighting").GlobalShadows} -- BLACKLISTING
@@ -59,10 +59,38 @@ Supports:
 
 If enabled, RenderDistance limits the player's sight, saving up memory by making objects that are too far from the player's current Distance not render at all *(by making the transparency to 1)*. Do note that this option can only be used on the client.
 
-You can blacklist specific parts that you don't want the module to change the transparency of.
+You can blacklist specific objects that you don't want the module to change the transparency of.
 ```lua
 local ge = require(game:GetService("ReplicatedStorage").GraphicsEditor).new()
 ge.CastShadow.Blacklist = {game:GetService("Lighting").GlobalShadows} -- BLACKLISTING
 
 ge:SetOption(ge.Lighting, false)
+```
+
+## PostProcessing
+Supports:
+* Blacklists
+
+If disabled, post-processing effects like BloomEffect or ColorCorrectionEffect and other objects like Sky and Atmosphere are disabled _(moved to ReplicatedStorage)._
+
+You can blacklist specific objects that you don't want the module to touch.
+```lua
+local ge = require(game:GetService("ReplicatedStorage").GraphicsEditor).new()
+ge.CastShadow.Blacklist = {game:GetService("Lighting").Sky} -- BLACKLISTING
+
+ge:SetOption(ge.PostProcessing, false)
+```
+
+## TextureAppearance
+Supports:
+* Blacklists
+
+If disabled, all Decals, Textures, and SurfaceAppearances will be disabled _(moved to ReplicatedStorage)._
+
+You can blacklist specific objects that you don't want the module to touch.
+```lua
+local ge = require(game:GetService("ReplicatedStorage").GraphicsEditor).new()
+ge.CastShadow.Blacklist = {workspace.SpawnLocation.Decal} -- BLACKLISTING
+
+ge:SetOption(ge.TextureAppearance, false)
 ```
