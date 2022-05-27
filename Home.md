@@ -22,7 +22,10 @@ There are two functions for the entire module, making it easier to use and navig
 
 The current available options are `CastShadow`, `Lighting`, `RenderDistance`, `PostProcessing`, and `TextureAppearance`.
 
-# Functions
+# Options
+The options are the main aspects of what you can modify in the scope of graphics *(what Roblox allows us to edit graphics-wise)*. 
+
+Do note that all of these options are reversible!
 
 ## CastShadow
 <img src="https://user-images.githubusercontent.com/83262692/170482064-2b468f82-909a-414d-a9ac-0a60c5d25298.png" width="820" height="460">
