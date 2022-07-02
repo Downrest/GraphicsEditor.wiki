@@ -82,7 +82,7 @@ ge:SetOption(ge.RenderDistance, false)
 <img src="https://user-images.githubusercontent.com/83262692/170483730-b5a8c74f-b93c-4b2f-ad9d-5131c59bc8aa.png" width="820" height="460">
 </details>
 
-* If disabled, post-processing effects like BloomEffect or ColorCorrectionEffect and other objects like Sky and Atmosphere are disabled _(moved to ReplicatedStorage).
+* If disabled, post-processing effects like BloomEffect or ColorCorrectionEffect and other objects like Sky and Atmosphere are disabled _(moved to ReplicatedStorage)_.
 
 ```lua
 -- e.g.
