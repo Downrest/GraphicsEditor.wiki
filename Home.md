@@ -20,7 +20,7 @@ ge:SetOption(ge.Lighting, false)
 
 There are two functions for the entire module, making it easier to use and navigate through. These are ```ge.new()``` and ```ge:SetOption(option: any, state: boolean)```
 
-The current available options are `CastShadow`, `Lighting`, `RenderDistance`, `PostProcessing`, and `TextureAppearance`.
+The current available options are `CastShadow`, `Lighting`, `RenderDistance`, `PostProcessing`, `TextureAppearance`, and `ParticleRendering`.
 
 # Options
 The options are the main aspects of what you can modify in the scope of graphics *(what Roblox allows us to edit graphics-wise)*. 
