@@ -11,13 +11,24 @@
 local ge = require(game.ReplicatedStorage.GraphicsEditor).new()
 ```
 
-## *[function](https://developer.roblox.com/en-us/articles/Function)* GraphicsEditor:SetOption(option: any, state: [boolean](https://developer.roblox.com/en-us/articles/Boolean))
+## *[function](https://developer.roblox.com/en-us/articles/Function)* GraphicsEditor:SetGraphic(option: [string](https://developer.roblox.com/en-us/api-reference/lua-docs/string), state: [boolean](https://developer.roblox.com/en-us/articles/Boolean))
 * Toggles a graphics option
 
 ```lua
 -- e.g.
 
-ge:SetOption(ge.ParticleRendering, false)
+ge:SetGraphic("ParticleRendering", false)
+```
+______
+## *[option]()* All
+* Toggles all current options
+
+```lua
+-- e.g.
+
+local ge = require(game:GetService("ReplicatedStorage").GraphicsEditor).new()
+
+ge:SetGraphic("All", false)
 ```
 
 ## *[option]()* CastShadow
@@ -35,7 +46,7 @@ ge:SetOption(ge.ParticleRendering, false)
 local ge = require(game:GetService("ReplicatedStorage").GraphicsEditor).new()
 ge.CastShadow.Blacklist = {workspace.Part1, workspace.Part2} -- BLACKLISTING
 
-ge:SetOption(ge.CastShadow, false)
+ge:SetGraphic("CastShadow", false)
 ```
 
 ## *[option]()* Lighting
@@ -53,7 +64,7 @@ ge:SetOption(ge.CastShadow, false)
 local ge = require(game:GetService("ReplicatedStorage").GraphicsEditor).new()
 ge.Lighting.Blacklist = {game:GetService("Lighting").GlobalShadows} -- BLACKLISTING
 
-ge:SetOption(ge.Lighting, false)
+ge:SetGraphic("Lighting", false)
 ```
 
 ## *[option]()* RenderDistance
@@ -72,7 +83,7 @@ local ge = require(game:GetService("ReplicatedStorage").GraphicsEditor).new()
 ge.RenderDistance.Blacklist = {workspace.Part1} -- BLACKLISTING
 ge.RenderDistance.Distance = 15 -- DISTANCE
 
-ge:SetOption(ge.RenderDistance, false)
+ge:SetGraphic("RenderDistance", false)
 ```
 
 ## *[option]()* PostProcessing
@@ -90,7 +101,7 @@ ge:SetOption(ge.RenderDistance, false)
 local ge = require(game:GetService("ReplicatedStorage").GraphicsEditor).new()
 ge.PostProcessing.Blacklist = {game:GetService("Lighting").Sky} -- BLACKLISTING
 
-ge:SetOption(ge.PostProcessing, false)
+ge:SetGraphic("PostProcessing", false)
 ```
 
 ## *[option]()* TextureAppearance
@@ -108,7 +119,7 @@ ge:SetOption(ge.PostProcessing, false)
 local ge = require(game:GetService("ReplicatedStorage").GraphicsEditor).new()
 ge.TextureAppearance.Blacklist = {workspace.SpawnLocation.Decal} -- BLACKLISTING
 
-ge:SetOption(ge.TextureAppearance, false)
+ge:SetGraphic("TextureAppearance", false)
 ```
 
 ## *[option]()* ParticleRendering
@@ -126,5 +137,5 @@ ge:SetOption(ge.TextureAppearance, false)
 local ge = require(game:GetService("ReplicatedStorage").GraphicsEditor).new()
 ge.ParticleRendering.Blacklist = {workspace.Part1.Fire} -- BLACKLISTING
 
-ge:SetOption(ge.ParticleRendering, false)
+ge:SetGraphic("ParticleRendering", false)
 ```
