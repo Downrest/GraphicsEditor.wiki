@@ -15,10 +15,10 @@ Example usage:
 ```lua
 local ge = require(game:GetService("ReplicatedStorage").GraphicsEditor).new()
 
-ge:SetOption(ge.Lighting, false)
+ge.SetGraphic("Lighting", false)
 ```
 
-There are two functions for the entire module, making it easier to use and navigate through. These are ```ge.new()``` and ```ge:SetOption(option: any, state: boolean)```
+There are two functions for the entire module, making it easier to use and navigate through. These are ```ge.new()``` and ```ge:SetGraphic(option: string, state: boolean)```
 
 The current available options are `CastShadow`, `Lighting`, `RenderDistance`, `PostProcessing`, `TextureAppearance`, and `ParticleRendering`.
 
